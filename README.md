@@ -13,6 +13,11 @@ TASK 2 (CALCULATOR) STATUS
   . TASK 2 -Completed
 Submitted By
 Mukula S.S
+
+TASK 3 (PASSWORD GENERATOR) STATUS 
+   . TASK 3 - Completed
+Submitted By 
+Mukula  S.S 
  
 
 
